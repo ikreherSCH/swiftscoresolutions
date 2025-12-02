@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftScore - AI Grading Solution for Educators</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom font family */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        /* Custom button styling */
+        .cta-button {
+            transition: all 0.2s ease-in-out;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-10 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-blue-600">
+                SwiftScore
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="text-gray-600 hover:text-blue-600 transition duration-150">Features</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-blue-600 transition duration-150">How It Works</a>
+                <a href="#inquiry" class="text-blue-600 font-semibold hover:text-blue-700 transition duration-150">Pricing Inquiry</a>
+            </nav>
+            <div class="md:hidden">
+                <!-- Simple mobile menu placeholder (not functional, but good practice) -->
+                <button class="text-gray-600 hover:text-blue-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="py-20 sm:py-32 bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4">
+                    Instantly Grade. Effortlessly Teach.
+                </h1>
+                <p class="text-xl sm:text-2xl opacity-90 mb-8 max-w-3xl mx-auto">
+                    SwiftScore is the AI-based grading solution designed to save educators hours every week, giving you more time to focus on your students.
+                </p>
+                <a href="#inquiry" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-blue-600 bg-white shadow-lg hover:bg-gray-100 md:py-4 md:text-lg md:px-10 cta-button">
+                    Get a Custom Pricing Plan
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Features Section -->
+        <section id="features" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-12">Features Built for Educators</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Feature 1: Speed -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                            <!-- Icon: Speedometer -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Lightning-Fast Grading</h3>
+                        <p class="text-gray-600">From essays to short-answer quizzes, SwiftScore processes student submissions in seconds, reducing your grading time by up to 90%.</p>
+                    </div>
+
+                    <!-- Feature 2: Consistency -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 rounded-full bg-indigo-100 text-indigo-600 mb-4">
+                            <!-- Icon: Checklist/Accuracy -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Unbiased & Consistent Scoring</h3>
+                        <p class="text-gray-600">Our AI uses customizable rubrics to ensure every student receives a fair, objective, and consistent score every time, free from human fatigue.</p>
+                    </div>
+
+                    <!-- Feature 3: Insight -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 rounded-full bg-green-100 text-green-600 mb-4">
+                            <!-- Icon: Chart/Analytics -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Deep Student Analytics</h3>
+                        <p class="text-gray-600">Instantly generate reports on common misconceptions and class performance trends to inform your lesson planning effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. How It Works Section -->
+        <section id="how-it-works" class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-12">The Grading Process, Simplified.</h2>
+                <div class="flex flex-col md:flex-row justify-between items-start space-y-8 md:space-y-0 md:space-x-12">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center text-center p-4">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-600 text-white rounded-full text-2xl font-bold mb-4 shadow-lg">1</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Upload Submissions</h3>
+                        <p class="text-gray-600">Securely upload assignments (text, PDFs, or images) to the SwiftScore platform.</p>
+                    </div>
+                    <!-- Separator -->
+                    <div class="hidden md:block w-full border-t-2 border-dashed border-gray-300 mt-8 self-center"></div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center text-center p-4">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-600 text-white rounded-full text-2xl font-bold mb-4 shadow-lg">2</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">AI Scoring</h3>
+                        <p class="text-gray-600">Our AI model applies your predefined rubric and generates a score and comprehensive feedback.</p>
+                    </div>
+                    <!-- Separator -->
+                    <div class="hidden md:block w-full border-t-2 border-dashed border-gray-300 mt-8 self-center"></div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center text-center p-4">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-600 text-white rounded-full text-2xl font-bold mb-4 shadow-lg">3</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Review & Export</h3>
+                        <p class="text-gray-600">Quickly review the results, make optional adjustments, and export grades to your LMS or records.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Pricing Inquiry/Contact Form Section -->
+        <section id="inquiry" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gray-50 p-6 sm:p-10 rounded-xl shadow-2xl border-t-4 border-blue-600">
+                    <h2 class="text-3xl font-bold text-gray-900 text-center mb-4">Get a Custom Pricing Quote</h2>
+                    <p class="text-lg text-gray-600 text-center mb-8">
+                        Whether you are a single teacher, a department, or an entire school district, we have a plan for you. Tell us about your needs for a personalized estimate.
+                    </p>
+
+                    <form id="inquiryForm" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Your Full Name</label>
+                            <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Work Email</label>
+                            <input type="email" id="email" name="email" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+
+                        <div>
+                            <label for="institution" class="block text-sm font-medium text-gray-700">School/Institution Name</label>
+                            <input type="text" id="institution" name="institution" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+
+                        <div>
+                            <label for="scale" class="block text-sm font-medium text-gray-700">Estimated Scale of Use</label>
+                            <select id="scale" name="scale" required class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-lg shadow-sm transition duration-150">
+                                <option value="">Select your scale...</option>
+                                <option value="single">Single Teacher / Personal Use</option>
+                                <option value="department">Small Department (5-10 Teachers)</option>
+                                <option value="school">Whole School / Campus</option>
+                                <option value="district">School District / Multi-Campus</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="needs" class="block text-sm font-medium text-gray-700">Specific Grading Needs/Questions</label>
+                            <textarea id="needs" name="needs" rows="4" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-lg font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 cta-button">
+                            Submit Inquiry
+                        </button>
+                    </form>
+
+                    <!-- Submission Confirmation Message Box -->
+                    <div id="confirmationMessage" class="hidden mt-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg relative" role="alert">
+                        <strong class="font-bold">Success!</strong>
+                        <span class="block sm:inline">Thank you for your inquiry. A SwiftScore specialist will contact you shortly!</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 mt-12">
+        <div class="max-w-7xl mx-auto py-12 px-4 overflow-hidden sm:px-6 lg:px-8">
+            <p class="text-center text-base text-gray-400">
+                &copy; 2025 SwiftScore, LLC. All rights reserved.
+            </p>
+            <p class="mt-2 text-center text-sm text-gray-500">
+                AI Grading Solutions for the Future of Education.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // In a real application, you would send this data to your server here (e.g., using fetch API).
+            // For this single-page site, we will just simulate a successful submission.
+
+            // Get the form and confirmation elements
+            const form = document.getElementById('inquiryForm');
+            const messageBox = document.getElementById('confirmationMessage');
+
+            // Hide the form and show the confirmation message
+            form.style.display = 'none';
+            messageBox.style.display = 'block';
+
+            // Optional: Log data to console for testing
+            const formData = new FormData(form);
+            const data = {};
+            formData.forEach((value, key) => (data[key] = value));
+            console.log('Inquiry Submitted (Simulated):', data);
+        });
+    </script>
+</body>
+</html>
